@@ -56,3 +56,16 @@ class TestPackage(unittest.TestCase):
             with self.assertRaises(ValueError):
                 s.fetch(self.args, self.files)
             run.assert_not_called()
+
+    def test_small_file_redirect_and_final_size(self):
+        def download(cmd, **kwargs):
+            # Redirect responses can exceed the size of the final metadata file.
+            self.assertGreaterEqual(int(cmd[cmd.index("--max-filesize") + 1]), 1024 * 1024)
+            Path(cmd[-2]).write_bytes(b"abcd")
+
+        with patch.object(s, "destination", return_value=self.root), patch.object(
+            s.subprocess, "run", side_effect=download
+        ):
+            with self.assertRaisesRegex(ValueError, "size mismatch"):
+                s.fetch(self.args, self.files)
+        self.assertFalse(self.target.exists())

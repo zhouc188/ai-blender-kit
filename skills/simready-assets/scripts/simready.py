@@ -113,7 +113,7 @@ def fetch(args, files):
             out = Path(tmp) / rel
             out.parent.mkdir(parents=True, exist_ok=True)
             url = SOURCE + "/resolve/" + REV + "/" + args.name + "/" + quote(rel)
-            subprocess.run(CURL + ["--max-filesize", str(info["size"]), "-o", str(out), url], check=True)
+            subprocess.run(CURL + ["--max-filesize", str(max(1048576, info["size"])), "-o", str(out), url], check=True)
             check(out, info)
         (Path(tmp) / "receipt.json").write_text(json.dumps(receipt, indent=2))
         guard()
