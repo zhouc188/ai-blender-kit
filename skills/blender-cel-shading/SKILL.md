@@ -32,4 +32,4 @@ description: 为 Blender EEVEE 中的日系二维动画风格角色设计、校�
 - [Blender 5.2 手册：Shader to RGB](https://docs.blender.org/manual/en/5.2/render/shader_nodes/color/shader_to_rgb.html)
 - [Blender 手册：Color Ramp](https://docs.blender.org/manual/en/latest/interface/controls/templates/color_ramp.html)
 
-以上步骤为独立编写的工作流；本版按官方手册核对，在 Blender 4.3.2 后台实测构建 5 个节点、4 条连接、Constant 插值通过；云端 EEVEE 渲染遇到 EGL 环境错误，尚无有效 A/B 图像对比，目标设备仍待视觉验收。
+以上步骤为独立编写的工作流；本版按官方手册核对，使用 Blender 4.3.2 在后台构建 5 个节点、4 条连接和 Constant 插值，并实际渲染 A/B 球体。192×192、EEVEE、8 采样、Standard、正交相机、Sun 强度 3、环境强度 0.1；亮部暖色、暗部蓝色。以不透明主体像素（alpha > 250）内 R > G > B 的像素作为本例亮区近似：阈值 0.35 时 10,550 / 16,706（63.15%），0.55 时 7,795 / 16,706（46.66%）。目视也确认亮区缩小。此判别法只适用于该测试色板；不代表角色脸部、刘海投影、动画、Blender 5.2 或其他设备已通过验证。
