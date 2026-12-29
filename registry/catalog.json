@@ -1,0 +1,100 @@
+{
+  "resources": [
+    {
+      "name": "arjun988/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "task": "分阶段精修与引擎导出",
+      "check": "与同名技能按作者区分，选择单一任务入口"
+    },
+    {
+      "name": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "task": "实时编辑",
+      "check": "确认当前文件和可执行操作范围"
+    },
+    {
+      "name": "voyager-so/physika",
+      "url": "https://github.com/voyager-so/physika",
+      "task": "碰撞与破碎",
+      "check": "先做代理碰撞测试"
+    },
+    {
+      "name": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "task": "视频重建",
+      "check": "独立尺寸标定和留出帧复核"
+    },
+    {
+      "name": "Prithvi-Web/cinematic-city-blender",
+      "url": "https://github.com/Prithvi-Web/cinematic-city-blender",
+      "task": "程序化城市",
+      "check": "控制实例数量和远景细节"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "task": "独立建模引擎",
+      "check": "核实目标平台并回导验证"
+    },
+    {
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "task": "代码影视流程",
+      "check": "区分单机技能和集群流程"
+    },
+    {
+      "name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "task": "跨媒介创作",
+      "check": "按项目选择对应技能"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "task": "动画风格研究",
+      "check": "区分 C++ 示例与 Blender 原生资产"
+    },
+    {
+      "name": "EL4CTEO/blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "task": "后台工具与质量检查",
+      "check": "按 Blender 版本核验脚本参数"
+    },
+    {
+      "name": "nvidia/simready-assets",
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "task": "USD 道具",
+      "check": "保留依赖与许可，复核材质"
+    }
+  ],
+  "posts": [
+    {
+      "url": "https://x.com/AdrianPunk115/status/2137508357301064077",
+      "title": "从用途倒推模型精度"
+    },
+    {
+      "url": "https://x.com/goan999999/status/2136812634733265061",
+      "title": "代码影视制作选型"
+    },
+    {
+      "url": "https://x.com/UT_Codex/status/2136675848187195394",
+      "title": "多角度参考与角色复用"
+    },
+    {
+      "url": "https://x.com/Linwzot/status/2136605409351971055",
+      "title": "专项技能合集"
+    },
+    {
+      "url": "https://x.com/Jackmudr/status/2134641571324989844",
+      "title": "Bob 建模对照实验"
+    },
+    {
+      "url": "https://x.com/bei351009016/status/2134200157243670966",
+      "title": "实时连接、技能与物理工具"
+    },
+    {
+      "url": "https://x.com/AdityaUmale17/status/2133564185514766470",
+      "title": "实景重建、物理和城市短片"
+    }
+  ]
+}

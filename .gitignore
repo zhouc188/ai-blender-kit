@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.blend*
+*.usd*
+*.glb
+*.fbx
+*.local.*
+.env*
+downloads/
