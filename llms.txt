@@ -5,6 +5,7 @@ registry/catalog.json
 templates/SCENE.template.md
 skills/blender-production/SKILL.md
 skills/blender-shot-design/SKILL.md
+skills/blender-cel-shading/SKILL.md
 skills/simready-assets/SKILL.md
 docs/01-brief.md
 docs/02-materials.md

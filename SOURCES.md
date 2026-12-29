@@ -29,3 +29,9 @@
 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | USD 道具 | 保留依赖与许可，复核材质 |
 
 NVIDIA 数据集页面标注 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。逐包检查附带许可，作品中注明名称、来源、许可和修改内容。
+
+## 官方文档：赛璐璐角色材质
+
+- [Blender 5.2 Shader to RGB](https://docs.blender.org/manual/en/5.2/render/shader_nodes/color/shader_to_rgb.html)：EEVEE 非写实材质链及限制。
+- [Blender Color Ramp](https://docs.blender.org/manual/en/latest/interface/controls/templates/color_ramp.html)：Constant 插值及色块阈值。
+- 对应原创技能：[blender-cel-shading](skills/blender-cel-shading/SKILL.md)。

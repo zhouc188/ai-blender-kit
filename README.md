@@ -1,11 +1,12 @@
 # AI Blender Kit
 
-用中文向 Codex 等 AI 助手说明要做的模型、镜头或道具。仓库提供三个可单独使用的技能、两个 Python 脚本，以及可复制的制作记录和提示词。
+用中文向 Codex 等 AI 助手说明要做的模型、镜头或道具。仓库提供四个可单独使用的技能、两个 Python 脚本，以及可复制的制作记录和提示词。
 
 | 任务 | 技能 | 可验证的结果 |
 |---|---|---|
 | 建模与工程检查 | [blender-production](skills/blender-production/SKILL.md) | 工程网格、尺寸、摄像机和贴图的 JSON 报告 |
 | 产品、角色与实景镜头 | [blender-shot-design](skills/blender-shot-design/SKILL.md) | 分镜、对照预览与抽查帧记录 |
+| 赛璐璐角色材质 | [blender-cel-shading](skills/blender-cel-shading/SKILL.md) | 明暗阈值、刘海投影及动画阴影对照验收 |
 | NVIDIA SimReady 道具 | [simready-assets](skills/simready-assets/SKILL.md) | 按名称查找、估算单件容量、校验入库 |
 
 ## 快速使用

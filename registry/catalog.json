@@ -65,6 +65,18 @@
       "url": "https://huggingface.co/datasets/nvidia/simready-assets",
       "task": "USD 道具",
       "check": "保留依赖与许可，复核材质"
+    },
+    {
+      "name": "Blender Manual: Shader to RGB",
+      "url": "https://docs.blender.org/manual/en/5.2/render/shader_nodes/color/shader_to_rgb.html",
+      "task": "赛璐璐角色材质",
+      "check": "EEVEE 专用，核对 Combined 实际渲染"
+    },
+    {
+      "name": "Blender Manual: Color Ramp",
+      "url": "https://docs.blender.org/manual/en/latest/interface/controls/templates/color_ramp.html",
+      "task": "离散明暗色块",
+      "check": "Constant 插值，固定其他变量对比阈值"
     }
   ],
   "posts": [
