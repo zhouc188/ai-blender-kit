@@ -77,6 +77,12 @@
       "url": "https://docs.blender.org/manual/en/latest/interface/controls/templates/color_ramp.html",
       "task": "离散明暗色块",
       "check": "Constant 插值，固定其他变量对比阈值"
+    },
+    {
+      "name": "Quixel Megascans",
+      "url": "https://quixel.com/license",
+      "task": "实景扫描模型、材质和贴花",
+      "check": "核对 Fab 条目许可、格式、分辨率及贴图通道"
     }
   ],
   "posts": [
@@ -107,6 +113,10 @@
     {
       "url": "https://x.com/AdityaUmale17/status/2133564185514766470",
       "title": "实景重建、物理和城市短片"
+    },
+    {
+      "title": "Quixel 素材与按需选型",
+      "url": "https://x.com/boooogifq/status/2137891438939848959"
     }
   ]
 }

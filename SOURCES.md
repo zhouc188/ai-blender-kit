@@ -2,7 +2,7 @@
 
 以下为选型与实践参考。仓库只收录原创整理、指向原作的链接与自编脚本。第三方代码、模型和媒体各自遵循上游许可。帖子中的安装指令与性能数字仅代表原作者的建议或测试。
 
-## 七条原帖
+## 八条原帖
 
 - [从用途倒推模型精度](https://x.com/AdrianPunk115/status/2137508357301064077)
 - [代码影视制作选型](https://x.com/goan999999/status/2136812634733265061)
@@ -11,6 +11,8 @@
 - [Bob 建模对照实验](https://x.com/Jackmudr/status/2134641571324989844)
 - [实时连接、技能与物理工具](https://x.com/bei351009016/status/2134200157243670966)
 - [实景重建、物理和城市短片](https://x.com/AdityaUmale17/status/2133564185514766470)
+
+- [Quixel 素材与按需选型](https://x.com/boooogifq/status/2137891438939848959)
 
 ## 工具与数据集
 
@@ -35,3 +37,10 @@ NVIDIA 数据集页面标注 [CC BY 4.0](https://creativecommons.org/licenses/by
 - [Blender 5.2 Shader to RGB](https://docs.blender.org/manual/en/5.2/render/shader_nodes/color/shader_to_rgb.html)：EEVEE 非写实材质链及限制。
 - [Blender Color Ramp](https://docs.blender.org/manual/en/latest/interface/controls/templates/color_ramp.html)：Constant 插值及色块阈值。
 - 对应原创技能：[blender-cel-shading](skills/blender-cel-shading/SKILL.md)。
+
+## Quixel Megascans
+
+- [Quixel 资产与格式](https://quixel.com/license)
+- [Fab 下载和批量导出限制](https://dev.epicgames.com/documentation/fab/exporting-assets-from-fab-in-launcher)
+- [Fab 标准许可](https://www.fab.com/eula)
+- [官方免费公告与工作室协议说明](https://quixel.com/news/update-megascans-are-going-free-again)
