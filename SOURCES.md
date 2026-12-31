@@ -44,3 +44,7 @@ NVIDIA 数据集页面标注 [CC BY 4.0](https://creativecommons.org/licenses/by
 - [Fab 下载和批量导出限制](https://dev.epicgames.com/documentation/fab/exporting-assets-from-fab-in-launcher)
 - [Fab 标准许可](https://www.fab.com/eula)
 - [官方免费公告与工作室协议说明](https://quixel.com/news/update-megascans-are-going-free-again)
+
+## glTF 2.0 交付检查
+
+- [KhronosGroup/glTF-Validator 2.0.0-dev.3.10](https://github.com/KhronosGroup/glTF-Validator/tree/2.0.0-dev.3.10)：Apache-2.0，预发布版；检查规范与二进制数据并输出报告，不代替造型、绑定及引擎验收。参见该版本的 [问题清单](https://github.com/KhronosGroup/glTF-Validator/blob/2.0.0-dev.3.10/ISSUES.md)。

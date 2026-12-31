@@ -29,3 +29,4 @@ blender --background --factory-startup --disable-autoexec --offline-mode --threa
 - `dimensions_bu` 是 Blender 对象包围盒尺寸。启用物理单位时乘 `scale_length` 得米。检查负缩放和非均匀缩放对法线、倒角及绑定的影响。
 - `file_images` 涵盖整个工程。对 `missing` 或 `missing_or_inaccessible` 先查材质是否实际使用、外部文件是否可访问。对 `review` 单独核实分块贴图、图像序列和未解析的相对路径。
 - 若 `active_camera` 为空且用户需要出图，先指定镜头。使用低分辨率预览核对实际构图，报告中分开列出已验证项目、未验证项目和待处理问题。公开报告前检查对象名与图像名是否含敏感信息。
+- glTF / GLB 交付可先用 Khronos glTF-Validator 查文件规范，再独立检查造型比例及空场景回导；见 [三层验收及静态反例](../../docs/07-qa.md)。按实际版本记录报告，文件无错误不代表角色轮廓、蒙皮或目标引擎通过。

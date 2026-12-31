@@ -83,6 +83,12 @@
       "url": "https://quixel.com/license",
       "task": "实景扫描模型、材质和贴花",
       "check": "核对 Fab 条目许可、格式、分辨率及贴图通道"
+    },
+    {
+      "name": "KhronosGroup/glTF-Validator",
+      "url": "https://github.com/KhronosGroup/glTF-Validator/tree/2.0.0-dev.3.10",
+      "task": "glTF / GLB 格式与引用检查",
+      "check": "记录版本和报告，独立核对造型及引擎回导"
     }
   ],
   "posts": [
