@@ -48,3 +48,7 @@ NVIDIA 数据集页面标注 [CC BY 4.0](https://creativecommons.org/licenses/by
 ## glTF 2.0 交付检查
 
 - [KhronosGroup/glTF-Validator 2.0.0-dev.3.10](https://github.com/KhronosGroup/glTF-Validator/tree/2.0.0-dev.3.10)：Apache-2.0，预发布版；检查规范与二进制数据并输出报告，不代替造型、绑定及引擎验收。参见该版本的 [问题清单](https://github.com/KhronosGroup/glTF-Validator/blob/2.0.0-dev.3.10/ISSUES.md)。
+
+## 代码驱动的角色精修
+
+- [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot/tree/acd77b1dc71295ae664a1c0c40779b85bf34cda2)：MIT（上游明确排除参考图目录 `prompt/`），Clay 0.5.8 创作案例。查阅固定提交的 README、技能全目录与比较脚本；本仓库仅整理地标对齐与回归验收方法，不引入参考图、代码、外部指令或运行依赖。作者展示和耗时未独立复现。
