@@ -95,6 +95,12 @@
       "url": "https://github.com/andrewtdiz/anime-pilot/tree/acd77b1dc71295ae664a1c0c40779b85bf34cda2",
       "task": "代码建模的角色地标与渲染对照",
       "check": "MIT 不含 prompt 参考图；Clay 示例，不自动安装；固定尺度与地标分别核验"
+    },
+    {
+      "name": "makehumancommunity/mpfb2",
+      "url": "https://github.com/makehumancommunity/mpfb2/tree/v2.0.18",
+      "task": "参数化人体及姿态控制参考",
+      "check": "Blender 4.2+；代码 GPL、随包资产 CC0；投影比例、骨架兼容与身份分开验证"
     }
   ],
   "posts": [

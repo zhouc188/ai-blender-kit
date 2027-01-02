@@ -52,3 +52,8 @@ NVIDIA 数据集页面标注 [CC BY 4.0](https://creativecommons.org/licenses/by
 ## 代码驱动的角色精修
 
 - [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot/tree/acd77b1dc71295ae664a1c0c40779b85bf34cda2)：MIT（上游明确排除参考图目录 `prompt/`），Clay 0.5.8 创作案例。查阅固定提交的 README、技能全目录与比较脚本；本仓库仅整理地标对齐与回归验收方法，不引入参考图、代码、外部指令或运行依赖。作者展示和耗时未独立复现。
+
+## 参数化人体与姿态参考
+
+- [makehumancommunity/mpfb2 v2.0.18](https://github.com/makehumancommunity/mpfb2/releases/tag/v2.0.18)（2026-10-11）：Blender 4.2+ 扩展；[版本许可](https://github.com/makehumancommunity/mpfb2/blob/v2.0.18/LICENSE.md) 区分 GPL 代码、CC0 随包资产与输出，第三方素材另核。
+- [OpenPose 官方文档](https://static.makehumancommunity.org/mpfb/docs/openpose/index.html) 及 [v2.0.18 导出实现](https://github.com/makehumancommunity/mpfb2/blob/v2.0.18/src/mpfb/ui/operations/ai/operators/saveopenpose.py)：查证投影、骨架与面部数据限制；[代理网格文档](https://static.makehumancommunity.org/mpfb/docs/assets/concept_proxymeshes.html) 说明重新贴合基础体形。本仓库只整理原创验收方法，未安装或运行扩展及下游模型。
